@@ -2,22 +2,30 @@ body {
   font-family: Broadway, Georgia, serif;
   background-color: rgb(48, 47, 66);
   text-align: center;
+  
 }
 
 h1 {
   color: rgb(129, 139, 192);
   font-size: 40px;
-  -webkit-text-stroke: 0;
+  background-color: rgb(129, 139, 192);
+  color: rgb(48, 47, 66);
+  padding: 60px;
+  margin: 40px auto;
+  width: 70%;
+  border-radius: 30px;
+  
 }
 
 p {
   color: rgb(129, 139, 192);
   font-size: 30px;
-  -webkit-text-stroke: 0;
+
 }
 
 a {
-  color: rgb(129, 139, 192);
+ color: rgb(129, 139, 192);
   font-size: 50px;
-  -webkit-text-stroke: 0;
+  display: block;
+  margin: 20px auto;
 }
