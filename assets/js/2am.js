@@ -1,4 +1,4 @@
-let targetElement = document.querySelector("h2");
+let targetElement = document.querySelector("h2 a");
 
 targetElement.addEventListener("mouseover", function() {
     targetElement.innerText = "7 P.M.";

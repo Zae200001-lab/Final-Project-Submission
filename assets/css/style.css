@@ -26,10 +26,9 @@ p {
 a {
  color: rgb(129, 139, 192);
   font-size: 50px;
-  display: block;
   margin: 20px auto;
 }
 
 body.late-night {
-  background-color: darkblue;
+  background-color: rgb(28, 28, 45);
 }
