@@ -2,11 +2,14 @@ body {
   font-family: Broadway, Georgia, serif;
   background-color: rgb(48, 47, 66);
   text-align: center;
+  background-image: url("../img/moonspace.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 90%;
   
 }
 
 h1 {
-  color: rgb(129, 139, 192);
   font-size: 40px;
   background-color: rgb(129, 139, 192);
   color: rgb(48, 47, 66);
@@ -31,4 +34,10 @@ a {
 
 body.late-night {
   background-color: rgb(28, 28, 45);
+  background-image: url("../img/moonspacealt.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 90%;
+  
 }
+
